@@ -85,7 +85,7 @@ To improve my programming skills, work on real-world projects, and grow as a Sof
 
 ---
 ⭐ Thanks for visiting my profile!
-- GitHub: https://github.com/ritikasingh24
+- GitHub: https://github.com/ritikaasingh24
 
 ---
 ⭐ Thanks for visiting my profile!
