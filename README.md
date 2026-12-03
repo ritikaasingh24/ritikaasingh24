@@ -77,11 +77,11 @@ To improve my programming skills, work on real-world projects, and grow as a Sof
 
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/ritika-singh-a13ba9453/
-- GitHub: https://github.com/ritikasingh24
+- GitHub: https://github.com/ritikaasingh24
 
 ---
 ⭐ Thanks for visiting my profile!
-- GitHub: https://github.com/ritikasingh24
+- GitHub: https://github.com/ritikaasingh24
 
 ---
 ⭐ Thanks for visiting my profile!
